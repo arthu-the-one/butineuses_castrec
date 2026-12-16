@@ -111,7 +111,7 @@ CREATE TABLE IF NOT EXISTS VENTE (
 );
 ```
 
-## Stack et mise en place
+## Environnement technique et mise en place
 
 Depuis Ubuntu, dans le dossier:
 ```bash
@@ -177,14 +177,14 @@ PG_PASSWORD=your_password
 PG_DATABASE=db_name
 ```
 
-Dans .env :
+Insérer vos propres données dans .env :
 ```dotenv
-PORT=3000
-PG_HOST=database
-PG_PORT=5432
-PG_USER=postgres
-PG_PASSWORD=password
-PG_DATABASE=butineuses
+PORT=<mon_port>
+PG_HOST=<mon_host>
+PG_PORT=<mon_pg_port>
+PG_USER=<mon_user>
+PG_PASSWORD=<mon_password>
+PG_DATABASE=<mon_db_name>
 ```
 
 [Retour au sommaire](../README.md)

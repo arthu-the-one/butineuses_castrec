@@ -6,7 +6,7 @@
 
 # 3 & 4 — API REST & Gestion des erreurs
 
-## Vue d'ensemble des routes:
+## Vue d'ensemble des fonctionnalités et des routes
 
 Ordre |	Fonctionnalité | Routes
 --- | --- | ---

@@ -15,7 +15,7 @@ faciliter sa lecture, sa maintenance et son évolution.
 
 ### Préparatifs
 
-- [Modèles de données (MLD, MPD) | Stack et Mise en Place](./StepByStep/00-Preparatifs.md)
+- [Modèles de données (MLD, MPD) | Environnement technique et mise en place](./StepByStep/00-Preparatifs.md)
 
 ### 1 - Configuration du projet
 

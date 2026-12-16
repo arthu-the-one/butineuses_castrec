@@ -144,7 +144,7 @@ export class FormatPot {
 }
 ```
 
-### Configuration des Entités associatives :
+### Configuration des entités dépendantes
 
 #### Rucher
 - ``src/entities/Rucher.ts`` :

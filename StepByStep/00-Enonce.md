@@ -6,7 +6,7 @@
 
 Vous allez transformer la base de données de la coopérative en une **API REST** fonctionnelle, qui remplacera les carnets papier des apiculteurs.
 
-## Stack et mise en place
+## Environnement technique et mise en place
 
 Organisez le code ainsi, une entité par fichier et une route par ressource :
 
