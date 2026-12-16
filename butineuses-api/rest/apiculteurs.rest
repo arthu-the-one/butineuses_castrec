@@ -1,0 +1,120 @@
+# ================================
+#           Apiculteurs
+# ================================
+
+### Récupérer tous les apiculteurs
+GET http://localhost:3000/apiculteurs
+
+### Récupérer un apiculteur précis
+GET http://localhost:3000/apiculteurs/1
+
+### Tester un identifiant invalide (400)
+GET http://localhost:3000/apiculteurs/abc
+
+### Tester un apiculteur inexistant (404)
+GET http://localhost:3000/apiculteurs/9999
+
+
+### Ajouter un apiculteur
+POST http://localhost:3000/apiculteurs
+Content-Type: application/json
+
+{
+    "nom": "Dupont",
+    "prenom": "Jean",
+    "telephone": "0601020304",
+    "dateAdhesion": "2026-12-15"
+}
+
+### Tester un ajout incomplet (400)
+POST http://localhost:3000/apiculteurs
+Content-Type: application/json
+
+{
+    "nom": "Dupont"
+}
+
+### Création avec un nom vide (400)
+POST http://localhost:3000/apiculteurs
+Content-Type: application/json
+
+{
+    "nom": "",
+    "prenom": "Jean",
+    "telephone": "0601020304",
+    "dateAdhesion": "2026-12-15"
+}
+
+### Création avec un nom contenant uniquement des espaces (400)
+POST http://localhost:3000/apiculteurs
+Content-Type: application/json
+
+{
+    "nom": "   ",
+    "prenom": "Jean",
+    "telephone": "0601020304",
+    "dateAdhesion": "2026-12-15"
+}
+
+
+### Modifier un apiculteur
+PUT http://localhost:3000/apiculteurs/1
+Content-Type: application/json
+
+{
+    "telephone": "0611223344"
+}
+
+### Tester une modification vide (400)
+PUT http://localhost:3000/apiculteurs/1
+Content-Type: application/json
+
+{}
+
+### Tester une modification sur un apiculteur inexistant (404)
+PUT http://localhost:3000/apiculteurs/9999
+Content-Type: application/json
+
+{
+    "nom": "Martin"
+}
+
+### Modification avec un nom vide (400)
+PUT http://localhost:3000/apiculteurs/1
+Content-Type: application/json
+
+{
+    "nom": ""
+}
+
+### Modification avec un nom contenant uniquement des espaces (400)
+PUT http://localhost:3000/apiculteurs/1
+Content-Type: application/json
+
+{
+    "nom": "   "
+}
+
+### Modification avec un champ vide et un autre renseigné (400)
+PUT http://localhost:3000/apiculteurs/1
+Content-Type: application/json
+
+{
+    "nom": "",
+    "prenom": "Jean"
+}
+
+### Modification avec des espaces autour du nom (200)
+PUT http://localhost:3000/apiculteurs/1
+Content-Type: application/json
+
+{
+    "nom": "  Martin  "
+}
+
+
+### Supprimer un apiculteur
+DELETE http://localhost:3000/apiculteurs/1
+
+### Tester la suppression d'un apiculteur inexistant (404)
+DELETE http://localhost:3000/apiculteurs/9999

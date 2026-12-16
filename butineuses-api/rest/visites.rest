@@ -1,0 +1,25 @@
+@baseUrl = http://localhost:3000
+
+### Récupérer l'historique des visites d'une ruche
+GET {{baseUrl}}/ruches/1/visites
+
+
+### Enregistrer une visite
+POST {{baseUrl}}/ruches/1/visites
+Content-Type: application/json
+
+{
+    "numAdherent": 1,
+    "dateVisite": "2026-12-15",
+    "observations": "Vérification de la colonie et de la reine."
+}
+
+
+### Enregistrer une visite sans observations
+POST {{baseUrl}}/ruches/1/visites
+Content-Type: application/json
+
+{
+    "numAdherent": 1,
+    "dateVisite": "2026-12-16"
+}

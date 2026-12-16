@@ -1,0 +1,15 @@
+@baseUrl = http://localhost:3000
+
+### Récupérer une ruche
+GET {{baseUrl}}/ruches/1
+
+
+### Enregistrer une nouvelle ruche
+POST {{baseUrl}}/ruches
+Content-Type: application/json
+
+{
+    "modele": "Dadant",
+    "dateInstallation": "2026-04-15",
+    "anneeReine": 2024
+}

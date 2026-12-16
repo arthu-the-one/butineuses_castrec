@@ -1,0 +1,21 @@
+@baseUrl = http://localhost:3000
+
+### Récupérer tous les ruchers
+GET {{baseUrl}}/ruchers
+
+
+### Créer un nouveau rucher
+POST {{baseUrl}}/ruchers
+Content-Type: application/json
+
+{
+    "codeRucher": "RUCHER01",
+    "nomRucher": "Rucher des Chênes",
+    "commune": "Dinard",
+    "typeEmplacement": "foret",
+    "numAdherent": 1
+}
+
+
+### Récupérer les ruches actuellement présentes dans un rucher
+GET {{baseUrl}}/ruchers/RUCHER01/ruches

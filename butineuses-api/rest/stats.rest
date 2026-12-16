@@ -1,0 +1,8 @@
+@baseUrl = http://localhost:3000
+
+### Production totale par variété
+GET {{baseUrl}}/stats/production-par-variete
+
+
+### Production totale par rucher
+GET {{baseUrl}}/stats/production-par-rucher

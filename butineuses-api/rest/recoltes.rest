@@ -1,0 +1,36 @@
+@baseUrl = http://localhost:3000
+
+### Récupérer toutes les récoltes
+GET {{baseUrl}}/recoltes
+
+
+### Récupérer les récoltes d'une variété
+GET {{baseUrl}}/recoltes?varieteId=AC
+
+
+### Récupérer les récoltes à partir d'une date
+GET {{baseUrl}}/recoltes?du=2026-01-01
+
+
+### Récupérer les récoltes jusqu'à une date
+GET {{baseUrl}}/recoltes?au=2026-12-31
+
+
+### Récupérer les récoltes sur une période
+GET {{baseUrl}}/recoltes?du=2026-01-01&au=2026-12-31
+
+
+### Récupérer les récoltes d'une variété sur une période
+GET {{baseUrl}}/recoltes?varieteId=AC&du=2026-01-01&au=2026-12-31
+
+
+### Enregistrer une récolte
+POST {{baseUrl}}/recoltes
+Content-Type: application/json
+
+{
+    "numRuche": 1,
+    "codeVariete": "AC",
+    "dateRecolte": "2026-08-15",
+    "poidsKg": 12.5
+}
