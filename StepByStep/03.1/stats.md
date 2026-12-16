@@ -122,7 +122,7 @@ app.use("/stats", statsRoutes);
 ...
 ```
 
-## Vérification des requêtes SQL générées
+## Test
 - ``rest/stats.rest`` :
 ```http
 @baseUrl = http://localhost:3000

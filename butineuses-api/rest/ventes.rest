@@ -1,0 +1,13 @@
+@baseUrl = http://localhost:3000
+
+### Enregistrer une vente
+POST {{baseUrl}}/ventes
+Content-Type: application/json
+
+{
+    "numMarche": 1,
+    "codeVariete": "AC",
+    "codeFormat": "250G",
+    "quantite": 10,
+    "prixUnitaire": 5.50
+}

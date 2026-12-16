@@ -1,0 +1,4 @@
+@baseUrl = http://localhost:3000
+
+### Récupérer la liste de tous les marchés
+GET {{baseUrl}}/marches

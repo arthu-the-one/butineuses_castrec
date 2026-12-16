@@ -7,6 +7,9 @@ import visitesRoutes from "./routes/visites.routes.js";
 import varietesRoutes from "./routes/varietes.routes.js";
 import recoltesRoutes from "./routes/recoltes.routes.js";
 import statsRoutes from "./routes/stats.routes.js";
+import emplacementsRoutes from "./routes/emplacements.routes.js";
+import marchesRoutes from "./routes/marches.routes.js";
+import ventesRoutes from "./routes/ventes.routes.js";
 
 const app = express();
 
@@ -18,9 +21,12 @@ app.use('/apiculteurs', apiculteursRoutes);
 app.use("/ruchers", ruchersRoutes);
 app.use("/ruches", ruchesRoutes);
 app.use("/", visitesRoutes);
+app.use("/", emplacementsRoutes);
 app.use("/varietes", varietesRoutes);
 app.use("/recoltes", recoltesRoutes);
 app.use("/stats", statsRoutes);
+app.use("/marches", marchesRoutes);
+app.use("/ventes", ventesRoutes);
 
 // Middleware de gestion des erreurs
 app.use(errMiddleware);

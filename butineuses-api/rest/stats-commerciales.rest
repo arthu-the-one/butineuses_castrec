@@ -1,0 +1,4 @@
+@baseUrl = http://localhost:3000
+
+### Récupérer les ventes totales par marché
+GET {{baseUrl}}/stats/ventes-par-marche

@@ -1,7 +1,8 @@
 import { Router } from "express";
 import {
     getProductionParVariete,
-    getProductionParRucher
+    getProductionParRucher,
+    getVentesParMarche
 } from "../services/stats.service.js";
 
 const router = Router();
@@ -25,5 +26,17 @@ router.get("/production-par-rucher", async (req, res, next) => {
         next(error);
     }
 });
+
+
+// Récupérer les ventes totales par marché
+router.get("/ventes-par-marche", async (req, res, next) => {
+    try {
+        const stats = await getVentesParMarche();
+        res.status(200).json(stats);
+    } catch (error) {
+        next(error);
+    }
+});
+
 
 export default router;

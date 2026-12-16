@@ -42,7 +42,7 @@ Cela permet également de conserver une requête structurée et adaptée aux rel
 
 # Réaliser les deux routes demandées :
 
-### Fonctionnalités attendues :
+Fonctionnalités attendues :
 
 - GET /stats/production-par-variete : récupérer le total des kilos récoltés par variété.
 - GET /stats/production-par-rucher : récupérer le total des kilos récoltés par rucher.
@@ -56,7 +56,7 @@ touch rest/stats.rest
 
 [Stats | Services, Routes, Rest](./03.1/stats.md)
 
-### Résultats attendus :
+## Vérification des requêtes SQL générées
 
 Depuis la console avec nos containers lancés :
 

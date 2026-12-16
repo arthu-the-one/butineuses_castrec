@@ -1,0 +1,15 @@
+@baseUrl = http://localhost:3000
+
+### Déplacer une ruche vers un autre rucher
+POST {{baseUrl}}/emplacements
+Content-Type: application/json
+
+{
+    "numRuche": 1,
+    "codeRucher": "RUCHER01",
+    "dateDebut": "2026-12-01"
+}
+
+
+### Consulter l'historique des emplacements d'une ruche
+GET {{baseUrl}}/ruches/1/emplacements

@@ -36,14 +36,7 @@ faciliter sa lecture, sa maintenance et son évolution.
 ### IV - Les statistiques avec TypeORM QueryBuilder
 - [Étape 5 — Requêtes d'agrégation](./StepByStep/04-agreg.md)
 
----
+## Niveau 2
 
-PLUS TARD
-
-**Évolutions futures (demandes du client) :**
-
-Ordre | Fonctionnalité | Routes
---- | --- | ---
-7 | Transhumance                | POST déplacements, GET emplacements
-8 | Marchés et ventes           | GET, POST
-9 | Statistiques commerciales   | GET ventes par marché
+### V - Nouvelles demandes du client
+- [Étape 6 — Transhumance et Ventes](./StepByStep/05-demande_client.md)
