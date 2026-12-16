@@ -60,7 +60,7 @@ docker compose logs -f application
 Résultat:
 ![Tables](./images/4_good_on_port3000.png)
 
-Pour tester les prochaines fonctions de l'API, créer le dossier ``rest`` pour recueillir nos fichiers de test.
+Pour tester les prochaines fonctions de l'API, créer le dossier `/rest` pour y regrouper les fichiers de test des requêtes HTTP
 ```bash
 mkdir -p rest
 ```
