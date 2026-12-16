@@ -42,7 +42,7 @@ Cela permet également de conserver une requête structurée et adaptée aux rel
 
 # Réaliser les deux routes demandées :
 
-Fonctionnalités attendues :
+### Fonctionnalités attendues :
 
 - GET /stats/production-par-variete : récupérer le total des kilos récoltés par variété.
 - GET /stats/production-par-rucher : récupérer le total des kilos récoltés par rucher.
@@ -55,6 +55,63 @@ touch rest/stats.rest
 ```
 
 [Stats | Services, Routes, Rest](./03.1/stats.md)
+
+### Résultats attendus :
+
+Depuis la console avec nos containers lancés :
+
+```bash
+docker compose logs -f application
+```
+
+Exécuter les request depuis le ``/rest/stats.rest``.
+
+Voir dans la console:
+
+![Ce qu'il doit s'afficher dans la console](./images/5_agreg_good.png)
+
+En remise en forme:
+
+```sql
+SELECT
+    variete.code_variete AS "codeVariete",
+    variete.libelle AS "libelle",
+    SUM(recolte.poids_kg) AS "totalKg"
+FROM recolte
+INNER JOIN variete
+    ON variete.code_variete = recolte.code_variete
+GROUP BY
+    variete.code_variete,
+    variete.libelle
+ORDER BY variete.libelle ASC;
+```
+
+```sql
+SELECT
+    rucher.code_rucher AS "codeRucher",
+    rucher.nom_rucher AS "nomRucher",
+    rucher.commune AS "commune",
+    SUM(recolte.poids_kg) AS "totalKg"
+FROM recolte
+INNER JOIN ruche
+    ON ruche.num_ruche = recolte.num_ruche
+INNER JOIN emplacement
+    ON emplacement.num_ruche = ruche.num_ruche
+    AND emplacement.date_debut <= recolte.date_recolte
+    AND (
+        emplacement.date_fin IS NULL
+        OR emplacement.date_fin >= recolte.date_recolte
+    )
+INNER JOIN rucher
+    ON rucher.code_rucher = emplacement.code_rucher
+GROUP BY
+    rucher.code_rucher,
+    rucher.nom_rucher,
+    rucher.commune
+ORDER BY rucher.nom_rucher ASC;
+```
+
+Magnifico !
 
 ---
 

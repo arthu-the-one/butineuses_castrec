@@ -34,7 +34,7 @@ faciliter sa lecture, sa maintenance et son évolution.
     - [3. 1 — Services, Routes, Test](./StepByStep/03.1-services_routes.md)
 
 ### IV - Les statistiques avec TypeORM QueryBuilder
-- [Étape 5 — Requête d'agrégations](./StepByStep/04-agreg.md)
+- [Étape 5 — Requêtes d'agrégation](./StepByStep/04-agreg.md)
 
 ---
 
